@@ -29,6 +29,9 @@ public class CollatzConjure {
             number = rd.nextInt(100000000) + 1;
         }
 
+        sc.close();
+
+
         // Arithmetic part of the Collatz conjure
 
         do {
